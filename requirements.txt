@@ -1,0 +1,27 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.1.0
+
+# Twilio
+twilio==9.4.3
+
+# HTTP Client
+httpx==0.28.1
+
+# Form data parsing (Twilio webhooks)
+python-multipart==0.0.29
+
+# Database
+aiosqlite==0.21.0
+
+# Validation
+pydantic==2.11.1
+pydantic-settings==2.8.1
+
+# Logging
+python-json-logger==3.3.0
+
+# Dev / Testing
+pytest==8.3.5
+pytest-asyncio==0.25.3
